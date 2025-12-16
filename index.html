@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c27e5987434cd16ecbe95d9f3f760f78 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c27e5987434cd16ecbe95d9f3f760f78" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c27e5987434cd16ecbe95d9f3f760f78 = L.map(
+                "map_c27e5987434cd16ecbe95d9f3f760f78",
+                {
+                    center: [35.1987522, -111.651822],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_38f08e7c07ddc125057e98e750c45da9 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_38f08e7c07ddc125057e98e750c45da9.addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var marker_9fa1ab42d1fff9e86e7cb659ba540783 = L.marker(
+                [35.1987522, -111.651822],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_9f9f20b3eee31e1e5d7c632693d33855 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98d3d3a5befa41bd623a35216c98317b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_810138bc4c6b7fa1f0f80aa9a1c371de = $(`<div id="html_810138bc4c6b7fa1f0f80aa9a1c371de" style="width: 100.0%; height: 100.0%;">     <b>Stop 1.0</b><br>     Flagstaff, AZ<br>     Fort Tuthill<br>     Distance: 151 miles     </div>`)[0];
+                popup_98d3d3a5befa41bd623a35216c98317b.setContent(html_810138bc4c6b7fa1f0f80aa9a1c371de);
+            
+        
+
+        marker_9fa1ab42d1fff9e86e7cb659ba540783.bindPopup(popup_98d3d3a5befa41bd623a35216c98317b)
+        ;
+
+        
+    
+    
+                marker_9fa1ab42d1fff9e86e7cb659ba540783.setIcon(icon_9f9f20b3eee31e1e5d7c632693d33855);
+            
+    
+            var marker_6f7fa617f47bb9584d5412634e1e6836 = L.marker(
+                [37.7524811, -108.4596087],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_7568d037833eee82fa0b2f2f1ff60778 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f0e8e8173459e57cf746bf5cb20e96f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbb4429cd9d43d43f0be351de2e0950d = $(`<div id="html_dbb4429cd9d43d43f0be351de2e0950d" style="width: 100.0%; height: 100.0%;">     <b>Stop 2.0</b><br>     Dolores, CO<br>     Dolores River RV Resort<br>     Distance: 277 miles     </div>`)[0];
+                popup_4f0e8e8173459e57cf746bf5cb20e96f.setContent(html_dbb4429cd9d43d43f0be351de2e0950d);
+            
+        
+
+        marker_6f7fa617f47bb9584d5412634e1e6836.bindPopup(popup_4f0e8e8173459e57cf746bf5cb20e96f)
+        ;
+
+        
+    
+    
+                marker_6f7fa617f47bb9584d5412634e1e6836.setIcon(icon_7568d037833eee82fa0b2f2f1ff60778);
+            
+    
+            var marker_985df6f1ac366626b3abbc810ab39a0f = L.marker(
+                [39.2037774, -106.8695332],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_188b5259048052f6eab06500f8438fa3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5acc0c8de5e50ba2de883208571cdb19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_914b707fe351ed6ef39fc56ad1126207 = $(`<div id="html_914b707fe351ed6ef39fc56ad1126207" style="width: 100.0%; height: 100.0%;">     <b>Stop 3.0</b><br>     Pitkin, CO<br>     Al and Sherry Cabin<br>     Distance: 220 miles     </div>`)[0];
+                popup_5acc0c8de5e50ba2de883208571cdb19.setContent(html_914b707fe351ed6ef39fc56ad1126207);
+            
+        
+
+        marker_985df6f1ac366626b3abbc810ab39a0f.bindPopup(popup_5acc0c8de5e50ba2de883208571cdb19)
+        ;
+
+        
+    
+    
+                marker_985df6f1ac366626b3abbc810ab39a0f.setIcon(icon_188b5259048052f6eab06500f8438fa3);
+            
+    
+            var marker_7454086810f046c44025232fa68144f9 = L.marker(
+                [38.5371195, -105.990968],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_2e3adb027daaf9b68cff59d7eb9a9936 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e11143f2fd692a3214f24a26a89e4a1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21e6c4e456f4f0829c29546e7937bc5d = $(`<div id="html_21e6c4e456f4f0829c29546e7937bc5d" style="width: 100.0%; height: 100.0%;">     <b>Stop 4.0</b><br>     Salida, CO<br>     Riverside RV Park<br>     Distance: 75 miles     </div>`)[0];
+                popup_e11143f2fd692a3214f24a26a89e4a1c.setContent(html_21e6c4e456f4f0829c29546e7937bc5d);
+            
+        
+
+        marker_7454086810f046c44025232fa68144f9.bindPopup(popup_e11143f2fd692a3214f24a26a89e4a1c)
+        ;
+
+        
+    
+    
+                marker_7454086810f046c44025232fa68144f9.setIcon(icon_2e3adb027daaf9b68cff59d7eb9a9936);
+            
+    
+            var marker_194f56674db1788069a93a8a93bc92ca = L.marker(
+                [39.2508229, -106.2925238],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_a4a561ea6f360cb9f02445d0cd052e52 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_42840f6b8cf1ef0dfd6b4a8804f29bd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_307fea469c8e4cbd45031a76eca9f632 = $(`<div id="html_307fea469c8e4cbd45031a76eca9f632" style="width: 100.0%; height: 100.0%;">     <b>Stop 5.0</b><br>     Leadville, CO<br>     Sugar Loafin’<br>     Distance: 60 miles     </div>`)[0];
+                popup_42840f6b8cf1ef0dfd6b4a8804f29bd6.setContent(html_307fea469c8e4cbd45031a76eca9f632);
+            
+        
+
+        marker_194f56674db1788069a93a8a93bc92ca.bindPopup(popup_42840f6b8cf1ef0dfd6b4a8804f29bd6)
+        ;
+
+        
+    
+    
+                marker_194f56674db1788069a93a8a93bc92ca.setIcon(icon_a4a561ea6f360cb9f02445d0cd052e52);
+            
+    
+            var marker_e7cd12714a637b0029970367150500de = L.marker(
+                [40.3553915, -105.7176957],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_24d122a5e4ba9f8c82f59fe68251d4ca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93a624689c5a64950818b92590e9fd87 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dcd7d8040bdbf454d8f49be85b0edae4 = $(`<div id="html_dcd7d8040bdbf454d8f49be85b0edae4" style="width: 100.0%; height: 100.0%;">     <b>Stop 6.0</b><br>     Rocky Mountain National Park, CO<br>     KOA<br>     Distance: 115 miles     </div>`)[0];
+                popup_93a624689c5a64950818b92590e9fd87.setContent(html_dcd7d8040bdbf454d8f49be85b0edae4);
+            
+        
+
+        marker_e7cd12714a637b0029970367150500de.bindPopup(popup_93a624689c5a64950818b92590e9fd87)
+        ;
+
+        
+    
+    
+                marker_e7cd12714a637b0029970367150500de.setIcon(icon_24d122a5e4ba9f8c82f59fe68251d4ca);
+            
+    
+            var marker_856c3f22f288ca2862909cc55ab43917 = L.marker(
+                [41.3116442, -105.5917876],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_59ab0338dbaca5d1bdc85a79a4bbbb50 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0bdd5abae429de85fb396d2777f9e804 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5f756ea4ac42d7b288e13251303e5cb = $(`<div id="html_e5f756ea4ac42d7b288e13251303e5cb" style="width: 100.0%; height: 100.0%;">     <b>Stop 7.0</b><br>     Laramie, WY<br>     Laramie RV Resort<br>     Distance: 140 miles     </div>`)[0];
+                popup_0bdd5abae429de85fb396d2777f9e804.setContent(html_e5f756ea4ac42d7b288e13251303e5cb);
+            
+        
+
+        marker_856c3f22f288ca2862909cc55ab43917.bindPopup(popup_0bdd5abae429de85fb396d2777f9e804)
+        ;
+
+        
+    
+    
+                marker_856c3f22f288ca2862909cc55ab43917.setIcon(icon_59ab0338dbaca5d1bdc85a79a4bbbb50);
+            
+    
+            var marker_1c941741fe071f746dfb041084df0ebe = L.marker(
+                [44.5906121, -104.715103],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_70977b88a95344fe3cd380ef830609cd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a9c7f317697ea9a2848bfce719796517 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5764d6b4807f002c2d66384c4176bbfd = $(`<div id="html_5764d6b4807f002c2d66384c4176bbfd" style="width: 100.0%; height: 100.0%;">     <b>Stop 8.0</b><br>     Devils Tower, WY<br>     KOA<br>     Distance: 310 miles     </div>`)[0];
+                popup_a9c7f317697ea9a2848bfce719796517.setContent(html_5764d6b4807f002c2d66384c4176bbfd);
+            
+        
+
+        marker_1c941741fe071f746dfb041084df0ebe.bindPopup(popup_a9c7f317697ea9a2848bfce719796517)
+        ;
+
+        
+    
+    
+                marker_1c941741fe071f746dfb041084df0ebe.setIcon(icon_70977b88a95344fe3cd380ef830609cd);
+            
+    
+            var marker_12ad9b272be39fd5cdf7bd81cd072381 = L.marker(
+                [46.9139028, -103.5243536],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_f34e5329af6e59edb4030f0138df4033 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a735bfd3af470050b90a970556bfcc71 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e97cbe877bb226c86564738c02960be0 = $(`<div id="html_e97cbe877bb226c86564738c02960be0" style="width: 100.0%; height: 100.0%;">     <b>Stop 9.0</b><br>     Medora, ND<br>     Red Trail Campground<br>     Distance: 226 miles     </div>`)[0];
+                popup_a735bfd3af470050b90a970556bfcc71.setContent(html_e97cbe877bb226c86564738c02960be0);
+            
+        
+
+        marker_12ad9b272be39fd5cdf7bd81cd072381.bindPopup(popup_a735bfd3af470050b90a970556bfcc71)
+        ;
+
+        
+    
+    
+                marker_12ad9b272be39fd5cdf7bd81cd072381.setIcon(icon_f34e5329af6e59edb4030f0138df4033);
+            
+    
+            var marker_ae46a7c517226e7fc6119fcced243b40 = L.marker(
+                [49.6651238, -103.854034],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_2ea3943cf390361633e7f2919b6260b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5603e44ca0a2605da39b5cc3a5963511 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcf51d65a89cc0f51fb0ce4760b892cf = $(`<div id="html_bcf51d65a89cc0f51fb0ce4760b892cf" style="width: 100.0%; height: 100.0%;">     <b>Stop 10.0</b><br>     Weyburn, Saskatchewan<br>     River Park Campground<br>     Distance: 243 miles     </div>`)[0];
+                popup_5603e44ca0a2605da39b5cc3a5963511.setContent(html_bcf51d65a89cc0f51fb0ce4760b892cf);
+            
+        
+
+        marker_ae46a7c517226e7fc6119fcced243b40.bindPopup(popup_5603e44ca0a2605da39b5cc3a5963511)
+        ;
+
+        
+    
+    
+                marker_ae46a7c517226e7fc6119fcced243b40.setIcon(icon_2ea3943cf390361633e7f2919b6260b2);
+            
+    
+            var marker_f835948bbd289a1140500ffd8dc28a9a = L.marker(
+                [52.131802, -106.660767],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_bedab5a8284e7104037fb994221b874b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78dfcee2a4aec2ff6e1c52a3ac417353 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb5a7ae76aa258e5f97c9429a9323220 = $(`<div id="html_cb5a7ae76aa258e5f97c9429a9323220" style="width: 100.0%; height: 100.0%;">     <b>Stop 11.0</b><br>     Saskatoon, Saskatchewan<br>     Gordon Howe Campground<br>     Distance: 237 miles     </div>`)[0];
+                popup_78dfcee2a4aec2ff6e1c52a3ac417353.setContent(html_cb5a7ae76aa258e5f97c9429a9323220);
+            
+        
+
+        marker_f835948bbd289a1140500ffd8dc28a9a.bindPopup(popup_78dfcee2a4aec2ff6e1c52a3ac417353)
+        ;
+
+        
+    
+    
+                marker_f835948bbd289a1140500ffd8dc28a9a.setIcon(icon_bedab5a8284e7104037fb994221b874b);
+            
+    
+            var marker_31064ea84873697a82f1f82bb3e2f330 = L.marker(
+                [50.04303, -110.679016],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_691a6a0676cfab8f3837e899f05af7d0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_298f2d9011d6cd1956a7d0e97e82c25c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edc588a059f5422922a48d84fdc37155 = $(`<div id="html_edc588a059f5422922a48d84fdc37155" style="width: 100.0%; height: 100.0%;">     <b>Stop 12.0</b><br>     Medicine Hat, Alberta<br>     Gas City Campground<br>     Distance: 285 miles     </div>`)[0];
+                popup_298f2d9011d6cd1956a7d0e97e82c25c.setContent(html_edc588a059f5422922a48d84fdc37155);
+            
+        
+
+        marker_31064ea84873697a82f1f82bb3e2f330.bindPopup(popup_298f2d9011d6cd1956a7d0e97e82c25c)
+        ;
+
+        
+    
+    
+                marker_31064ea84873697a82f1f82bb3e2f330.setIcon(icon_691a6a0676cfab8f3837e899f05af7d0);
+            
+    
+            var marker_aed773b55a6dc1c6c135709df2ba5c4a = L.marker(
+                [51.0456064, -114.057541],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_f0a1439a55f0991def4b5e6d2d526e13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d79a477cb7d5b5c321037c5249b2c613 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1f1b681adccdbc1b2c056c21764c368 = $(`<div id="html_f1f1b681adccdbc1b2c056c21764c368" style="width: 100.0%; height: 100.0%;">     <b>Stop 13.0</b><br>     Calgary, Alberta<br>     Springhill RV Park<br>     Distance: 190 miles     </div>`)[0];
+                popup_d79a477cb7d5b5c321037c5249b2c613.setContent(html_f1f1b681adccdbc1b2c056c21764c368);
+            
+        
+
+        marker_aed773b55a6dc1c6c135709df2ba5c4a.bindPopup(popup_d79a477cb7d5b5c321037c5249b2c613)
+        ;
+
+        
+    
+    
+                marker_aed773b55a6dc1c6c135709df2ba5c4a.setIcon(icon_f0a1439a55f0991def4b5e6d2d526e13);
+            
+    
+            var marker_6875ad3f66ff6fbeb6d5041a3ec2eb6b = L.marker(
+                [51.175076, -115.5720773],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_37549da86cfec915eaeb96ad0c4d5e49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a4f7c863832e872871c2c7738de71d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f2dd35d6ee6f2000c3e70c353d903c3 = $(`<div id="html_3f2dd35d6ee6f2000c3e70c353d903c3" style="width: 100.0%; height: 100.0%;">     <b>Stop 14.0</b><br>     Banff, Alberta<br>     Tunnel Mountain Village II<br>     Distance: 82 miles     </div>`)[0];
+                popup_0a4f7c863832e872871c2c7738de71d8.setContent(html_3f2dd35d6ee6f2000c3e70c353d903c3);
+            
+        
+
+        marker_6875ad3f66ff6fbeb6d5041a3ec2eb6b.bindPopup(popup_0a4f7c863832e872871c2c7738de71d8)
+        ;
+
+        
+    
+    
+                marker_6875ad3f66ff6fbeb6d5041a3ec2eb6b.setIcon(icon_37549da86cfec915eaeb96ad0c4d5e49);
+            
+    
+            var marker_b0986f668968c31f7892cf844609e9e3 = L.marker(
+                [50.998045, -118.1956709],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_86cdfa72057fd7037a652decc3adfe99 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f35634a23051076c3b126eac8a1e5024 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1872454346228f7350c19f6b72206789 = $(`<div id="html_1872454346228f7350c19f6b72206789" style="width: 100.0%; height: 100.0%;">     <b>Stop 15.0</b><br>     Revelstoke, British Columbia<br>     Lamplighter Campground<br>     Distance: 176 miles     </div>`)[0];
+                popup_f35634a23051076c3b126eac8a1e5024.setContent(html_1872454346228f7350c19f6b72206789);
+            
+        
+
+        marker_b0986f668968c31f7892cf844609e9e3.bindPopup(popup_f35634a23051076c3b126eac8a1e5024)
+        ;
+
+        
+    
+    
+                marker_b0986f668968c31f7892cf844609e9e3.setIcon(icon_86cdfa72057fd7037a652decc3adfe99);
+            
+    
+            var marker_5974a5c927733afdc3d82985486c2568 = L.marker(
+                [49.5003268, -119.593249],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_6a39acdcbfdf3a02e1bbd69ccbfca1ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_56bff6c429216410fae9b898f3c70d90 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffb1bfb06216ef6a4d256793b85a32d0 = $(`<div id="html_ffb1bfb06216ef6a4d256793b85a32d0" style="width: 100.0%; height: 100.0%;">     <b>Stop 16.0</b><br>     Penticton, British Columbia<br>     Oxbow RV Resort<br>     Distance: 162 miles     </div>`)[0];
+                popup_56bff6c429216410fae9b898f3c70d90.setContent(html_ffb1bfb06216ef6a4d256793b85a32d0);
+            
+        
+
+        marker_5974a5c927733afdc3d82985486c2568.bindPopup(popup_56bff6c429216410fae9b898f3c70d90)
+        ;
+
+        
+    
+    
+                marker_5974a5c927733afdc3d82985486c2568.setIcon(icon_6a39acdcbfdf3a02e1bbd69ccbfca1ce);
+            
+    
+            var marker_0be606b613bc57d0e183fbc9db0407b2 = L.marker(
+                [46.2804298, -119.275205],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_198ae9aa016eb31f66e5d9d6e2e7079e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b10a6d66a9ba4fed187e8d3de559369b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e98a1cd7a1c59ff432179974a1ae2343 = $(`<div id="html_e98a1cd7a1c59ff432179974a1ae2343" style="width: 100.0%; height: 100.0%;">     <b>Stop 17.0</b><br>     Richland, WA<br>     KOA<br>     Distance: 275 miles     </div>`)[0];
+                popup_b10a6d66a9ba4fed187e8d3de559369b.setContent(html_e98a1cd7a1c59ff432179974a1ae2343);
+            
+        
+
+        marker_0be606b613bc57d0e183fbc9db0407b2.bindPopup(popup_b10a6d66a9ba4fed187e8d3de559369b)
+        ;
+
+        
+    
+    
+                marker_0be606b613bc57d0e183fbc9db0407b2.setIcon(icon_198ae9aa016eb31f66e5d9d6e2e7079e);
+            
+    
+            var marker_074e98f6eacf9ef655eb946d3df52cde = L.marker(
+                [44.0581728, -121.3153096],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_ef750d0628eecdc5d0ca77f946c23438 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_053b3c5a00862bb20a9508327a3f9f69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c843df692d6429a3626d7dc9cb4a2114 = $(`<div id="html_c843df692d6429a3626d7dc9cb4a2114" style="width: 100.0%; height: 100.0%;">     <b>Stop 18.0</b><br>     Bend, OR<br>     The Camp<br>     Distance: 255 miles     </div>`)[0];
+                popup_053b3c5a00862bb20a9508327a3f9f69.setContent(html_c843df692d6429a3626d7dc9cb4a2114);
+            
+        
+
+        marker_074e98f6eacf9ef655eb946d3df52cde.bindPopup(popup_053b3c5a00862bb20a9508327a3f9f69)
+        ;
+
+        
+    
+    
+                marker_074e98f6eacf9ef655eb946d3df52cde.setIcon(icon_ef750d0628eecdc5d0ca77f946c23438);
+            
+    
+            var marker_c18b88bd94f912316317e5c97331f85e = L.marker(
+                [43.9800086, -124.1013089],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_0d641d8234a1847ee7b3e2466d496fad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_628ea0ec384ab210ed5394103af15735 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81e07ebed36e6131cde248fddb90a8e9 = $(`<div id="html_81e07ebed36e6131cde248fddb90a8e9" style="width: 100.0%; height: 100.0%;">     <b>Stop 19.0</b><br>     Florence, OR<br>     Port of Siuslaw Campground<br>     Distance: 195 miles     </div>`)[0];
+                popup_628ea0ec384ab210ed5394103af15735.setContent(html_81e07ebed36e6131cde248fddb90a8e9);
+            
+        
+
+        marker_c18b88bd94f912316317e5c97331f85e.bindPopup(popup_628ea0ec384ab210ed5394103af15735)
+        ;
+
+        
+    
+    
+                marker_c18b88bd94f912316317e5c97331f85e.setIcon(icon_0d641d8234a1847ee7b3e2466d496fad);
+            
+    
+            var marker_3a6ea1c2f749549c5a9562899f1a5d05 = L.marker(
+                [41.7522404, -124.1978539],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_f257e26db7f862ff085daaeb8b2352fe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d3d793056206b3eb1074678b37db7f7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_661e4f6e4f667a2f680f8fd80f0c4879 = $(`<div id="html_661e4f6e4f667a2f680f8fd80f0c4879" style="width: 100.0%; height: 100.0%;">     <b>Stop 20.0</b><br>     Crescent City, CA<br>     KOA<br>     Distance: 181 miles     </div>`)[0];
+                popup_d3d793056206b3eb1074678b37db7f7c.setContent(html_661e4f6e4f667a2f680f8fd80f0c4879);
+            
+        
+
+        marker_3a6ea1c2f749549c5a9562899f1a5d05.bindPopup(popup_d3d793056206b3eb1074678b37db7f7c)
+        ;
+
+        
+    
+    
+                marker_3a6ea1c2f749549c5a9562899f1a5d05.setIcon(icon_f257e26db7f862ff085daaeb8b2352fe);
+            
+    
+            var marker_9ee64f96e9a5bcb697b08640d93260c8 = L.marker(
+                [40.5863563, -122.391675],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_9742d2ee113e090d21b25a95f589b910 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e5e3b07411be45b1913435a8229a181a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fb31047a66b1140e8d9cb6d4fcd78be = $(`<div id="html_0fb31047a66b1140e8d9cb6d4fcd78be" style="width: 100.0%; height: 100.0%;">     <b>Stop 21.0</b><br>     Redding, CA<br>     Redding RV Park<br>     Distance: 212 miles     </div>`)[0];
+                popup_e5e3b07411be45b1913435a8229a181a.setContent(html_0fb31047a66b1140e8d9cb6d4fcd78be);
+            
+        
+
+        marker_9ee64f96e9a5bcb697b08640d93260c8.bindPopup(popup_e5e3b07411be45b1913435a8229a181a)
+        ;
+
+        
+    
+    
+                marker_9ee64f96e9a5bcb697b08640d93260c8.setIcon(icon_9742d2ee113e090d21b25a95f589b910);
+            
+    
+            var marker_aeca2268e6217ddfecfbabfafaa9f53a = L.marker(
+                [39.5261788, -119.812658],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_1e3b08622e72807e991213851ff7df46 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a40ee408e7c8f08a3a6fc67c0b526b09 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f9a9335c62d7ffdb630604d41a26f8b4 = $(`<div id="html_f9a9335c62d7ffdb630604d41a26f8b4" style="width: 100.0%; height: 100.0%;">     <b>Stop 22.0</b><br>     Reno, NV<br>     Meadow Run West<br>     Distance: 200 miles     </div>`)[0];
+                popup_a40ee408e7c8f08a3a6fc67c0b526b09.setContent(html_f9a9335c62d7ffdb630604d41a26f8b4);
+            
+        
+
+        marker_aeca2268e6217ddfecfbabfafaa9f53a.bindPopup(popup_a40ee408e7c8f08a3a6fc67c0b526b09)
+        ;
+
+        
+    
+    
+                marker_aeca2268e6217ddfecfbabfafaa9f53a.setIcon(icon_1e3b08622e72807e991213851ff7df46);
+            
+    
+            var marker_1d22c204dfdb59c1121ab44d790412ca = L.marker(
+                [39.2480588, -114.891718],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_9faa28e8b6160f48eb7776320c7fd50a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_54e38ea6bba463488b5af723d6d8c4eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57fac31ded6a3b83290327cabc5540a2 = $(`<div id="html_57fac31ded6a3b83290327cabc5540a2" style="width: 100.0%; height: 100.0%;">     <b>Stop 23.0</b><br>     Ely, NV<br>     KOA<br>     Distance: 325 miles     </div>`)[0];
+                popup_54e38ea6bba463488b5af723d6d8c4eb.setContent(html_57fac31ded6a3b83290327cabc5540a2);
+            
+        
+
+        marker_1d22c204dfdb59c1121ab44d790412ca.bindPopup(popup_54e38ea6bba463488b5af723d6d8c4eb)
+        ;
+
+        
+    
+    
+                marker_1d22c204dfdb59c1121ab44d790412ca.setIcon(icon_9faa28e8b6160f48eb7776320c7fd50a);
+            
+    
+            var marker_f87ff017bcec79916effb40c1e61800d = L.marker(
+                [37.108186, -113.5833189],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_656b08e7a919ace64a220a8b8c6485d1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5bd45b053675dce8748e795c00d8862a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_302fa60e6e2a3ec279f39f9b15449c05 = $(`<div id="html_302fa60e6e2a3ec279f39f9b15449c05" style="width: 100.0%; height: 100.0%;">     <b>Stop 24.0</b><br>     St. George, UT<br>     Desert Canyon RV Park<br>     Distance: 220 miles     </div>`)[0];
+                popup_5bd45b053675dce8748e795c00d8862a.setContent(html_302fa60e6e2a3ec279f39f9b15449c05);
+            
+        
+
+        marker_f87ff017bcec79916effb40c1e61800d.bindPopup(popup_5bd45b053675dce8748e795c00d8862a)
+        ;
+
+        
+    
+    
+                marker_f87ff017bcec79916effb40c1e61800d.setIcon(icon_656b08e7a919ace64a220a8b8c6485d1);
+            
+    
+            var marker_019f89fbde20db4204aa3a3ff40c7d8d = L.marker(
+                [37.201902, -113.187854],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_eed364c3ecdf4dc870d48c03239ef0d9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_433845572550d7e82948ec898504880c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67741464e519e55fb40ab06357bcacc7 = $(`<div id="html_67741464e519e55fb40ab06357bcacc7" style="width: 100.0%; height: 100.0%;">     <b>Stop 25.0</b><br>     Virgin, UT<br>     KOA<br>     Distance: 40 miles     </div>`)[0];
+                popup_433845572550d7e82948ec898504880c.setContent(html_67741464e519e55fb40ab06357bcacc7);
+            
+        
+
+        marker_019f89fbde20db4204aa3a3ff40c7d8d.bindPopup(popup_433845572550d7e82948ec898504880c)
+        ;
+
+        
+    
+    
+                marker_019f89fbde20db4204aa3a3ff40c7d8d.setIcon(icon_eed364c3ecdf4dc870d48c03239ef0d9);
+            
+    
+            var marker_f1cc2d2c54be8cb739aa5b3bbdef0000 = L.marker(
+                [35.1987522, -111.651822],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_1df897a942f06c19f1577f9afd1da9a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b916c41d38fe182979267d104f0c6191 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_652d43a6e8e14b4d126d28c846a7558a = $(`<div id="html_652d43a6e8e14b4d126d28c846a7558a" style="width: 100.0%; height: 100.0%;">     <b>Stop 26.0</b><br>     Flagstaff, AZ<br>     KOA<br>     Distance: 258 miles     </div>`)[0];
+                popup_b916c41d38fe182979267d104f0c6191.setContent(html_652d43a6e8e14b4d126d28c846a7558a);
+            
+        
+
+        marker_f1cc2d2c54be8cb739aa5b3bbdef0000.bindPopup(popup_b916c41d38fe182979267d104f0c6191)
+        ;
+
+        
+    
+    
+                marker_f1cc2d2c54be8cb739aa5b3bbdef0000.setIcon(icon_1df897a942f06c19f1577f9afd1da9a0);
+            
+    
+            var marker_baedd5ec4094c6489d9bc8b2bb42009e = L.marker(
+                [33.4255117, -111.940016],
+                {
+}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+    
+            var icon_463947c0128776b0c373e13e43a48999 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84b53260421bebb991e846c7c3cd28c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_179d2dec9a2874750d625dc5c6c41f55 = $(`<div id="html_179d2dec9a2874750d625dc5c6c41f55" style="width: 100.0%; height: 100.0%;">     <b>Stop 27.0</b><br>     Tempe, AZ<br>     Home<br>     Distance: 161 miles     </div>`)[0];
+                popup_84b53260421bebb991e846c7c3cd28c0.setContent(html_179d2dec9a2874750d625dc5c6c41f55);
+            
+        
+
+        marker_baedd5ec4094c6489d9bc8b2bb42009e.bindPopup(popup_84b53260421bebb991e846c7c3cd28c0)
+        ;
+
+        
+    
+    
+                marker_baedd5ec4094c6489d9bc8b2bb42009e.setIcon(icon_463947c0128776b0c373e13e43a48999);
+            
+    
+            var poly_line_7952e08dbf3e1b4b656d49c909608aa2 = L.polyline(
+                [[35.1987522, -111.651822], [37.7524811, -108.4596087], [39.2037774, -106.8695332], [38.5371195, -105.990968], [39.2508229, -106.2925238], [40.3553915, -105.7176957], [41.3116442, -105.5917876], [44.5906121, -104.715103], [46.9139028, -103.5243536], [49.6651238, -103.854034], [52.131802, -106.660767], [50.04303, -110.679016], [51.0456064, -114.057541], [51.175076, -115.5720773], [50.998045, -118.1956709], [49.5003268, -119.593249], [46.2804298, -119.275205], [44.0581728, -121.3153096], [43.9800086, -124.1013089], [41.7522404, -124.1978539], [40.5863563, -122.391675], [39.5261788, -119.812658], [39.2480588, -114.891718], [37.108186, -113.5833189], [37.201902, -113.187854], [35.1987522, -111.651822], [33.4255117, -111.940016]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_c27e5987434cd16ecbe95d9f3f760f78);
+        
+</script>
+</html>
